@@ -1,0 +1,12 @@
+Region,Category,sum,mean,count
+East,Clothing,1000.0,1000.0,1
+East,Electronics,2000.0,2000.0,1
+East,Food,300.0,300.0,1
+North,Clothing,7200.0,3600.0,2
+North,Electronics,6000.0,2000.0,3
+North,Food,630.0,315.0,2
+South,Clothing,3200.0,3200.0,1
+South,Electronics,4000.0,4000.0,1
+South,Food,540.0,540.0,1
+West,Clothing,4000.0,4000.0,1
+West,Food,240.0,240.0,1

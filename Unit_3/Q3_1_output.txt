@@ -1,0 +1,29 @@
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Enter six-digit account number: Account created.
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Enter six-digit account number: Account created.
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Account number: Amount: 
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Account number: Amount: 
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Account number: Receiver account number: Amount: 
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Account number: Amount: Invalid amount or insufficient balance.
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: New interest rate (%): Interest rate updated.
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: Account: 123456 | Balance: 600.00
+History: ['Deposit: 1000.00', 'Withdrawal: 100.00', 'Withdrawal: 300.00', 'Transfer to 654321: 300.00']
+Account: 654321 | Balance: 300.00
+History: ['Deposit: 300.00', 'Transfer from 123456: 300.00']
+Total accounts: 2
+Interest rate: 5.0 %
+
+1. Create  2. Deposit  3. Withdraw  4. Transfer  5. Display  6. Interest rate  7. List accounts  0. Exit
+Choice: 

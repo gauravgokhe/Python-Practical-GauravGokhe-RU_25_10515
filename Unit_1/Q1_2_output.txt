@@ -1,0 +1,16 @@
+Enter a paragraph: Enter a password: Words: 7
+Sentences: 2
+Uppercase: 2
+Lowercase: 33
+Digits: 10
+Special symbols: 4
+Spaces: 6
+Palindrome words: ['madam', 'sees', 'level']
+Reversed words: madaM sees .level tcatnoC moc.elpmaxe@em ro !0123456789
+Masked preview: Madam sees level. Contact m************m or 9*********!
+At least 10 characters : Pass
+Mixed case : Pass
+Contains digit : Pass
+Contains symbol : Pass
+No spaces : Pass
+Strength: 5 / 5

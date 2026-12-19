@@ -1,0 +1,5 @@
+MONTHLY PAYROLL REPORT
+E01   Amit         CSE          FullTimeEmployee   Rs. 54,000.00
+E02   Neha         Library      PartTimeEmployee   Rs. 18,000.00
+E03   Riya         Admin        Intern             Rs. 9,000.00
+Total monthly expenditure: Rs. 81,000.00

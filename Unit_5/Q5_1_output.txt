@@ -1,0 +1,99 @@
+Original data:
+     Order_ID       Date Region     Category Product  Units_Sold  Unit_Price
+0          1 2026-12-01  North  Electronics   Mouse         2.0       500.0
+1          2 2026-12-02  South     Clothing   Shirt         4.0       800.0
+2          3 2026-12-03   East         Food    Rice         5.0        60.0
+3          4 2026-12-04    NaN  Electronics   Mouse         3.0       500.0
+4          5 2026-12-05  North     Clothing   Shirt         6.0       800.0
+5          6 2026-12-06  North         Food    Rice         NaN        60.0
+6          7 2026-12-07  South  Electronics   Mouse         8.0       500.0
+7          8 2026-12-08   East     Clothing     NaN         2.0         NaN
+8          9 2026-12-09   West         Food    Rice         4.0        60.0
+9         10 2026-12-10  North  Electronics   Mouse         7.0       500.0
+10        11 2026-12-11  North     Clothing   Shirt         3.0       800.0
+11        12 2026-12-12  South         Food    Rice         9.0        60.0
+12        13 2026-12-13   East  Electronics   Mouse         4.0       500.0
+13        14 2026-12-14   West     Clothing   Shirt         5.0       800.0
+14        15 2026-12-15  North         Food    Rice         6.0        60.0
+15         1 2026-12-01  North  Electronics   Mouse         2.0       500.0
+16         2 2026-12-02  South     Clothing   Shirt         4.0       800.0
+
+Clean data:
+     Order_ID       Date Region  ... Units_Sold Unit_Price  Total_Sales
+0          1 2026-12-01  North  ...        2.0      500.0       1000.0
+1          2 2026-12-02  South  ...        4.0      800.0       3200.0
+2          3 2026-12-03   East  ...        5.0       60.0        300.0
+3          4 2026-12-04  North  ...        3.0      500.0       1500.0
+4          5 2026-12-05  North  ...        6.0      800.0       4800.0
+5          6 2026-12-06  North  ...        4.5       60.0        270.0
+6          7 2026-12-07  South  ...        8.0      500.0       4000.0
+7          8 2026-12-08   East  ...        2.0      500.0       1000.0
+8          9 2026-12-09   West  ...        4.0       60.0        240.0
+9         10 2026-12-10  North  ...        7.0      500.0       3500.0
+10        11 2026-12-11  North  ...        3.0      800.0       2400.0
+11        12 2026-12-12  South  ...        9.0       60.0        540.0
+12        13 2026-12-13   East  ...        4.0      500.0       2000.0
+13        14 2026-12-14   West  ...        5.0      800.0       4000.0
+14        15 2026-12-15  North  ...        6.0       60.0        360.0
+
+[15 rows x 8 columns]
+
+Sales above 2000 (loc):
+     Order_ID       Date Region  ... Units_Sold Unit_Price  Total_Sales
+1          2 2026-12-02  South  ...        4.0      800.0       3200.0
+4          5 2026-12-05  North  ...        6.0      800.0       4800.0
+6          7 2026-12-07  South  ...        8.0      500.0       4000.0
+9         10 2026-12-10  North  ...        7.0      500.0       3500.0
+10        11 2026-12-11  North  ...        3.0      800.0       2400.0
+13        14 2026-12-14   West  ...        5.0      800.0       4000.0
+
+[6 rows x 8 columns]
+
+First 3 rows (iloc):
+    Order_ID       Date Region  ... Units_Sold Unit_Price  Total_Sales
+0         1 2026-12-01  North  ...        2.0      500.0       1000.0
+1         2 2026-12-02  South  ...        4.0      800.0       3200.0
+2         3 2026-12-03   East  ...        5.0       60.0        300.0
+
+[3 rows x 8 columns]
+
+By region:
+             sum         mean  count
+Region                             
+East     3300.0  1100.000000      3
+North   13830.0  1975.714286      7
+South    7740.0  2580.000000      3
+West     4240.0  2120.000000      2
+
+By category:
+                  sum    mean  count
+Category                           
+Clothing     15400.0  3080.0      5
+Electronics  12000.0  2400.0      5
+Food          1710.0   342.0      5
+
+By region and category:
+                        sum    mean  count
+Region Category                          
+East   Clothing     1000.0  1000.0      1
+       Electronics  2000.0  2000.0      1
+       Food          300.0   300.0      1
+North  Clothing     7200.0  3600.0      2
+       Electronics  6000.0  2000.0      3
+       Food          630.0   315.0      2
+South  Clothing     3200.0  3200.0      1
+       Electronics  4000.0  4000.0      1
+       Food          540.0   540.0      1
+West   Clothing     4000.0  4000.0      1
+       Food          240.0   240.0      1
+
+Description:
+         Order_ID                 Date  Units_Sold  Unit_Price  Total_Sales
+count  15.000000                   15   15.000000   15.000000    15.000000
+mean    8.000000  2026-12-08 00:00:00    4.833333  433.333333  1940.666667
+min     1.000000  2026-12-01 00:00:00    2.000000   60.000000   240.000000
+25%     4.500000  2026-12-04 12:00:00    3.500000   60.000000   450.000000
+50%     8.000000  2026-12-08 00:00:00    4.500000  500.000000  1500.000000
+75%    11.500000  2026-12-11 12:00:00    6.000000  650.000000  3350.000000
+max    15.000000  2026-12-15 00:00:00    9.000000  800.000000  4800.000000
+std     4.472136                  NaN    2.067319  300.158688  1596.623521

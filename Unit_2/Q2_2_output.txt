@@ -1,0 +1,27 @@
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Number of terms (0-25): [0, 1, 1, 2, 3, 5, 8]
+Operation completed | Total operations: 1
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Number (0-100): 120
+Operation completed | Total operations: 2
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Enter integers separated by spaces: Sum: 6
+Operation completed | Total operations: 3
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Enter integers separated by spaces: Search for: Sorted list: [1, 3, 5, 9]
+Index (-1 means not found): 2
+Operation completed | Total operations: 4
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Enter integers separated by spaces: Clean: [0, 2, 3, 4]
+Evens: [0, 2, 4]
+Discounted: [0.0, 1.8, 2.7, 3.6]
+Squared: [0, 4, 16]
+Pipeline completed | Total operations: 5
+
+1. Fibonacci  2. Factorial  3. List sum  4. Binary search  5. Pipeline  0. Exit
+Choice: Total operations: 5

@@ -1,0 +1,71 @@
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Result: 9.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Result: 6.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Result: 12.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Result: 4.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Result: 8.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Result: 3.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Result: 0.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Result: 0.49999999999999994
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Result: 1.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Result: 0.0
+Audit: Successful
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Cannot divide by zero.
+Audit: Failed
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Cannot find square root of a negative number.
+Audit: Failed
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Value error: math domain error
+Audit: Failed
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: Enter number (angle in degrees for trig): Enter second number: Overflow: math range error
+Audit: Failed
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: {'operation': '+', 'a': 4.0, 'b': 5.0, 'result': 9.0}
+{'operation': '-', 'a': 8.0, 'b': 2.0, 'result': 6.0}
+{'operation': '*', 'a': 4.0, 'b': 3.0, 'result': 12.0}
+{'operation': '/', 'a': 8.0, 'b': 2.0, 'result': 4.0}
+{'operation': 'power', 'a': 2.0, 'b': 3.0, 'result': 8.0}
+{'operation': 'sqrt', 'a': 9.0, 'b': 0, 'result': 3.0}
+{'operation': 'log', 'a': 1.0, 'b': 0, 'result': 0.0}
+{'operation': 'sin', 'a': 30.0, 'b': 0, 'result': 0.49999999999999994}
+{'operation': 'cos', 'a': 0.0, 'b': 0, 'result': 1.0}
+{'operation': 'tan', 'a': 0.0, 'b': 0, 'result': 0.0}
+
++, -, *, /, power, sqrt, log, sin, cos, tan, history, exit
+Operation: 

@@ -1,0 +1,12 @@
+Number of students: Roll number: Name: Subject 1 marks: Subject 2 marks: Subject 3 marks: Subject 4 marks: Roll number: Name: Subject 1 marks: Subject 2 marks: Subject 3 marks: Subject 4 marks: Roll number: Name: Subject 1 marks: Subject 2 marks: Subject 3 marks: Subject 4 marks: Roll         Name               Total   Percent Grade
+101          Amit               350.0    87.50% A
+102          Neha               270.0    67.50% C
+103          Riya               180.0    45.00% F
+Topper: ('Amit', 87.5)
+Lowest scorer: ('Riya', 45.0)
+Subject 1 average: 56.67
+Subject 2 average: 73.33
+Subject 3 average: 70.00
+Subject 4 average: 66.67
+Passing all subjects: 2
+Ranked names: ('Amit', 'Neha', 'Riya')

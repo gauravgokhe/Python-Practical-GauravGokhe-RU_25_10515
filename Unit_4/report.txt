@@ -1,0 +1,13 @@
+SERVER LOG ANALYSIS
+Total lines: 20
+Total words: 124
+Total characters (including newlines): 1024
+INFO: 12
+WARNING: 4
+ERROR: 4
+Top 5 frequent words:
+info: 12
+server: 12
+started: 4
+successfully: 4
+warning: 4
